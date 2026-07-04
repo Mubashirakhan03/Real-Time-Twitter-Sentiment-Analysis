@@ -123,6 +123,13 @@ To run this project, you will need the following installed on your system:
    ```bash
    py producer-validation-tweets.py
    ```
+   To stream a Xquik tweet export instead of the bundled validation CSV, save
+   one tweet object per line with fields such as `id`, `username`, and `text`,
+   then run. For endpoint discovery, see the Xquik API catalog at
+   https://xquik.com/api/v1.
+   ```bash
+   py producer-validation-tweets.py --xquik-jsonl ../exports/xquik-tweets.jsonl --topic numtest --limit 100
+   ```
 
 6. **Run pyspark streaming (kafka consumer) app**:
    ```bash
